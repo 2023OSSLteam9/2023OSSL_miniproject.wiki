@@ -13,13 +13,11 @@
 
 [주요 기능](https://github.com/2023OSSLteam9/2023OSSL_miniproject/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 
-[마일리지 시스템]()
+[마일리지 시스템](https://github.com/2023OSSLteam9/2023OSSL_miniproject/wiki/%EB%A7%88%EC%9D%BC%EB%A6%AC%EC%A7%80-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 
 2. 협업
 
-[개발일지](https://github.com/pje1740/cart_savior/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-[협업 컨벤션](https://github.com/pje1740/cart_savior/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
-[프로젝트 참여자](https://github.com/pje1740/cart_savior/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
+[개발기록]()
 
 4. [회고](https://github.com/pje1740/cart_savior/wiki/%ED%9A%8C%EA%B3%A0)
 
