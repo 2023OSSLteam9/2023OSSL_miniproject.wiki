@@ -19,9 +19,10 @@
 
 [개발기록](https://github.com/2023OSSLteam9/2023OSSL_miniproject/wiki/%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 
-4. [회고]()
+4. [회고](https://github.com/2023OSSLteam9/2023OSSL_miniproject/wiki/%ED%9A%8C%EA%B3%A0)
 
-5. Who Are We
+5. [멤버 구성 및 역할]()
 
-안수민
+안수민 
+
 허성우
