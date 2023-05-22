@@ -5,7 +5,7 @@
 
 ---
 
-0. [Home](https://github.com/pje1740/cart_savior/wiki)
+0. [Home](https://github.com/2023OSSLteam9/2023OSSL_miniproject/wiki#welcome-to-the-2023ossl_miniproject-wiki--%EC%95%84%EB%84%88code)
 
 1. 서비스
 
