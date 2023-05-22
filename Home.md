@@ -1,6 +1,6 @@
-#**Welcome to the 2023OSSL_miniproject wiki! : '아너Code'**
+# **Welcome to the 2023OSSL_miniproject wiki! : '아너Code'**
 
-##** 2023OSSL_miniproject**
+
 ![image](https://github.com/2023OSSLteam9/2023OSSL_miniproject/assets/130054828/c3452912-3b9c-40e6-abae-2b56eb1d2933)
 
 ---
