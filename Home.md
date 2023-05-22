@@ -17,9 +17,9 @@
 
 2. 협업
 
-[개발기록]()
+[개발기록](https://github.com/2023OSSLteam9/2023OSSL_miniproject/wiki/%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 
-4. [회고](https://github.com/pje1740/cart_savior/wiki/%ED%9A%8C%EA%B3%A0)
+4. [회고]()
 
 5. Who Are We
 
