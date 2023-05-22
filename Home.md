@@ -11,7 +11,7 @@
 
 [서비스 상세](https://github.com/2023OSSLteam9/2023OSSL_miniproject/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
 
-[주요 기능]()
+[주요 기능](https://github.com/2023OSSLteam9/2023OSSL_miniproject/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 
 [마일리지 시스템]()
 
