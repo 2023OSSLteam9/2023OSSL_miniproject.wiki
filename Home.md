@@ -1,11 +1,11 @@
-Welcome to the 2023OSSL_miniproject wiki! : '아너Code'
+#**Welcome to the 2023OSSL_miniproject wiki! : '아너Code'**
 
-# 2023OSSL_miniproject
+##** 2023OSSL_miniproject**
 ![image](https://github.com/2023OSSLteam9/2023OSSL_miniproject/assets/130054828/c3452912-3b9c-40e6-abae-2b56eb1d2933)
 
 ---
 
-## 아너코드, 함께 코딩공부하고 마일리지 쌓는 개발자들의 커뮤니티
+## **아너코드, 함께 코딩공부하고 마일리지 쌓는 개발자들의 커뮤니티**
 코딩 공부를 시작하려는데 혼자 시작하기에 막막하신 분들!
 공부하다가 막히는 부분을 질문하고 해결할 곳이 없어서 답답한 학생들!
 코딩을 사랑하는 사람들이 모여서 코딩하고 서로 공유하는 커뮤니티 입니다. 
@@ -59,7 +59,7 @@ Welcome to the 2023OSSL_miniproject wiki! : '아너Code'
 깃허브 사용법을 익숙하게 익히기까지 많은 노력과 시간이 필요했고, 부담이 들기도 했지만 개발자로서의 첫걸음을 뗀 듯한 느낌이 들어서 정말 후회없는 시간이었습니다.
 이번에 프로젝트에서 진행한 주제를 가지고 더 고민해 보면서 다양한 기능들을 구현해 볼 예정입니다.
 
-### 멤버 구성 및 역할
+## 멤버 구성 및 역할
 22100430 안수민
 - WIKI 및 Home 구성
 - 로그인, 회원가입 기능 구현
